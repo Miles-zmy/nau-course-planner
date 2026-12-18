@@ -26,11 +26,12 @@
     {"code": "MAT 136", "slug": "mat-136", "title": "Calculus I", "units": 4, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=005211&catalogYear=2627"},
     {"code": "MAT 137", "slug": "mat-137", "title": "Calculus II", "units": 4, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=005213&catalogYear=2627"},
     {"code": "MAT 226", "slug": "mat-226", "title": "Discrete Mathematics", "units": 3, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=005221&catalogYear=2627"},
+    {"code": "MAT 237", "slug": "mat-237", "title": "Introductory Multivariable Calculus", "units": 2, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=014774&catalogYear=2627", "alternativeTo": "MAT 238"},
     {"code": "MAT 238", "slug": "mat-238", "title": "Calculus III", "units": 4, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=005223&catalogYear=2627"},
     {"code": "MAT 239", "slug": "mat-239", "title": "Differential Equations", "units": 3, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=005224&catalogYear=2627"},
     {"code": "MAT 316", "slug": "mat-316", "title": "Introduction to Linear Algebra", "units": 3, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=005229&catalogYear=2627"},
-    {"code": "MAT 318", "slug": "mat-318", "title": "Elementary Number Theory", "units": 3, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=005230&catalogYear=2627"},
     {"code": "MAT 320", "slug": "mat-320", "title": "Foundations of Mathematics", "units": 3, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=005232&catalogYear=2627"},
+    {"code": "MAT 318", "slug": "mat-318", "title": "Elementary Number Theory", "units": 3, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=005230&catalogYear=2627"},
     {"code": "MAT 362", "slug": "mat-362", "title": "Introduction to Numerical Analysis", "units": 3, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=005239&catalogYear=2627"}
   ]
 }
