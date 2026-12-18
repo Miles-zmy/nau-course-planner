@@ -2,26 +2,35 @@
   "catalogYear": "2026-2027",
   "source": "NAU Academic Catalog",
   "prerequisites": {
-    "CS 126": {
-      "prerequisite": [],
-      "preOrCorequisite": [["MAT 125", "MAT 125H"]],
-      "corequisite": ["CS 126L"],
-      "note": "Pre- or Corequisite: MAT 125 or MAT 125H or placement; Corequisite: CS 126L."
-    },
-    "CS 136": {
-      "prerequisite": ["CS 126"],
-      "corequisite": ["CS 136L"],
-      "minimumGrade": "C or better in CS 126"
-    },
-    "CS 200": {
-      "prerequisite": ["CS 126"],
-      "minimumGrade": "C or better in CS 126"
-    },
-    "CS 249": {
-      "prerequisite": ["CS 105", "CS 136"],
-      "preOrCorequisite": [["CS 200", "EE 215", "IMG 186"], "MAT 226"],
-      "minimumGrade": "C or better in all prerequisites",
-      "note": "Pre- or Corequisite: (CS 200, EE 215, or IMG 186) and MAT 226."
-    }
+    "CS 105": {"prerequisite": [], "note": "None listed in the catalog."},
+    "CS 126": {"prerequisite": [], "preOrCorequisite": [["MAT 125", "MAT 125H"]], "corequisite": ["CS 126L"], "note": "Pre- or Corequisite: MAT 125 or MAT 125H or placement; Corequisite: CS 126L."},
+    "CS 136": {"prerequisite": ["CS 126"], "corequisite": ["CS 136L"], "minimumGrade": "C or better in CS 126"},
+    "CS 200": {"prerequisite": ["CS 126"], "minimumGrade": "C or better in CS 126"},
+    "CS 205": {"prerequisite": ["CS 105"], "minimumGrade": "C or better"},
+    "CS 212": {"prerequisite": [["CS 126", "CYB 126", "ITC 250"]], "minimumGrade": "C or better"},
+    "CS 249": {"prerequisite": ["CS 105", "CS 136"], "preOrCorequisite": [["CS 200", "EE 215", "IMG 186"], "MAT 226"], "minimumGrade": "C or better in all prerequisites", "note": "Pre- or Corequisite: (CS 200, EE 215, or IMG 186) and MAT 226."},
+    "CS 305": {"prerequisite": ["CS 205"], "minimumGrade": "C or better"},
+    "CS 312": {"prerequisite": ["CS 212"], "minimumGrade": "C or better"},
+    "CS 315": {"prerequisite": ["MAT 226", "CS 249"], "minimumGrade": "C or better", "note": "BSCS major."},
+    "CS 345": {"prerequisite": [["CS 249", "CYB 136", "ITC 350"]], "minimumGrade": "C or better"},
+    "CS 376": {"prerequisite": ["CS 249"]},
+    "CS 386": {"prerequisite": ["CS 249", "CS 305", "ENG 305W"], "minimumGrade": "C or better"},
+    "CS 396": {"prerequisite": ["CS 249"], "minimumGrade": "C or better"},
+    "CS 421": {"prerequisite": ["CS 249"], "minimumGrade": "C or better", "note": "BSCS, BSSE, or BSCYB major."},
+    "CS 430": {"prerequisite": ["CS 249"]},
+    "CS 460": {"prerequisite": ["CS 249"], "minimumGrade": "C or better"},
+    "CS 470": {"prerequisite": [["CS 249", "AIML 249"]]},
+    "CS 480": {"prerequisite": [["CS 249", "CYB 136"]], "minimumGrade": "C or better"},
+    "CS 481": {"prerequisite": ["CS 315", "CS 396"], "minimumGrade": "C or better"},
+    "MAT 125": {"prerequisite": [["MAT 110", "MAT 114"]], "minimumGrade": "C or better", "note": "Or placement."},
+    "MAT 136": {"prerequisite": [["MAT 125", "MAT 125H"]], "minimumGrade": "C or better", "note": "Or placement."},
+    "MAT 137": {"prerequisite": [["MAT 136", "MAT 136H"]], "minimumGrade": "C or better"},
+    "MAT 226": {"prerequisite": [["MAT 121", "MAT 136", "MAT 136H"]], "minimumGrade": "C or better"},
+    "MAT 238": {"prerequisite": [["MAT 137", "MAT 137H"]], "minimumGrade": "C or better"},
+    "MAT 239": {"prerequisite": [["MAT 238", "MAT 238H"]], "minimumGrade": "C or better"},
+    "MAT 316": {"prerequisite": ["MAT 137"], "minimumGrade": "C or better"},
+    "MAT 318": {"prerequisite": ["MAT 320"], "minimumGrade": "C or better"},
+    "MAT 320": {"prerequisite": ["MAT 137", ["MAT 226", "MAT 232"]], "minimumGrade": "C or better", "note": "Foundation English."},
+    "MAT 362": {"prerequisite": ["MAT 239", ["ISM 220", "CS 122", "CS 126", "EE 222"]], "minimumGrade": "C or better in MAT 239"}
   }
 }
