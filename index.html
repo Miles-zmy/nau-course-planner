@@ -53,7 +53,8 @@ var COURSES=[
 ["mat-362","MAT 362 – Introduction to Numerical Analysis","mat",[["mat-239"],["cs-126"]],"005239","or ISM 220 / CS 122 / EE 222 instead of CS 126"]
 ];
 var params=new URLSearchParams(location.search);
-var done=new Set((params.get("done")||"").split(",").filter(Boolean));
+var validSlugs=new Set(COURSES.map(function(c){return c[0];}));
+var done=new Set((params.get("done")||"").split(",").filter(function(s){return validSlugs.has(s);}));
 var focus=params.get("focus")||"";
 function render(){
   ["cs","mat"].forEach(function(g){document.getElementById(g+"-list").innerHTML="";});
