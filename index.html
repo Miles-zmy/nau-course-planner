@@ -21,12 +21,12 @@
 <script>
 var COURSES=[
 ["cs-105","CS 105 – Computing Tools I","cs",[],"012995"],
-["cs-126","CS 126 – Computer Science I","cs",[],"001727","pre/coreq MAT 125 or placement; coreq CS 126L/AIML 126L"],
+["cs-126","CS 126 – Computer Science I","cs",[],"001727","pre/coreq MAT 125 or placement; coreq CS 126L/AIML 126L",[["mat-125"]]],
 ["cs-136","CS 136 – Computer Science II","cs",[["cs-126"]],"001728","coreq CS 136L/AIML 136L"],
 ["cs-200","CS 200 – Computer Organization","cs",[["cs-126"]],"009396"],
 ["cs-205","CS 205 – Computing Tools II","cs",[["cs-105"]],"012996"],
 ["cs-212","CS 212 – Web Programming I","cs",[["cs-126"]],"001735","or CYB 126 / ITC 250"],
-["cs-249","CS 249 – Data Structures","cs",[["cs-105"],["cs-136"]],"001737","pre/coreq CS 200/EE 215/IMG 186 and MAT 226"],
+["cs-249","CS 249 – Data Structures","cs",[["cs-105"],["cs-136"]],"001737","pre/coreq CS 200/EE 215/IMG 186 and MAT 226",[["cs-200"],["mat-226"]]],
 ["cs-305","CS 305 – Computing Tools III","cs",[["cs-205"]],"012997"],
 ["cs-312","CS 312 – Web Programming II","cs",[["cs-212"]],"013204"],
 ["cs-315","CS 315 – Automata Theory","cs",[["mat-226"],["cs-249"]],"001745","BSCS major"],
@@ -46,7 +46,7 @@ var COURSES=[
 ["mat-226","MAT 226 – Discrete Mathematics","mat",[["mat-136"]],"005221","or MAT 121"],
 ["mat-237","MAT 237 – Introductory Multivariable Calculus (alternative)","mat",[["mat-137"]],"014774","2 units; no credit for both MAT 237 and MAT 238"],
 ["mat-238","MAT 238 – Calculus III","mat",[["mat-137"]],"005223","no credit for both MAT 237 and MAT 238"],
-["mat-239","MAT 239 – Differential Equations","mat",[],"005224","pre/coreq MAT 237 or MAT 238"],
+["mat-239","MAT 239 – Differential Equations","mat",[],"005224","pre/coreq MAT 237 or MAT 238",[["mat-237","mat-238"]]],
 ["mat-316","MAT 316 – Introduction to Linear Algebra","mat",[["mat-137"]],"005229"],
 ["mat-320","MAT 320 – Foundations of Mathematics","mat",[["mat-137"],["mat-226"]],"005232","or MAT 232; Foundation English"],
 ["mat-318","MAT 318 – Elementary Number Theory","mat",[["mat-320"]],"005230"],
@@ -56,13 +56,24 @@ var params=new URLSearchParams(location.search);
 var validSlugs=new Set(COURSES.map(function(c){return c[0];}));
 var done=new Set((params.get("done")||"").split(",").filter(function(s){return validSlugs.has(s);}));
 var focus=params.get("focus")||"";
+var bySlug={};COURSES.forEach(function(c){bySlug[c[0]]=c;});
+function canTake(slug,seen){
+  if(done.has(slug))return true;
+  if(seen[slug])return false;
+  seen[slug]=true;
+  var c=bySlug[slug];if(!c)return false;
+  var preOk=c[3].every(function(opts){return opts.some(function(o){return done.has(o);});});
+  if(!preOk)return false;
+  var pc=c[6]||[];
+  return pc.every(function(opts){return opts.some(function(o){return canTake(o,Object.assign({},seen));});});
+}
 function render(){
   ["cs","mat"].forEach(function(g){document.getElementById(g+"-list").innerHTML="";});
   var eligible=0;
   COURSES.forEach(function(c){
     var slug=c[0],name=c[1],group=c[2],req=c[3],cid=c[4],note=c[5]||"";
     var isDone=done.has(slug);
-    var can=req.every(function(opts){return opts.some(function(o){return done.has(o);});});
+    var can=canTake(slug,{});
     if(can&&!isDone)eligible++;
     var li=document.createElement("li");
     li.id="course-"+slug;
