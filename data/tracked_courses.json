@@ -1,0 +1,5 @@
+{
+  "tracked": ["CS 126", "CS 136", "CS 200", "CS 249"],
+  "homepagePriorityOrder": ["CS 126", "CS 136", "CS 200", "CS 249"],
+  "priorityReason": "Sequence order: CS 126 unlocks CS 136 and CS 200; CS 136 and CS 200 (or an alternative) feed into CS 249."
+}
