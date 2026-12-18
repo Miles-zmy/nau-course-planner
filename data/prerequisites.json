@@ -1,0 +1,27 @@
+{
+  "catalogYear": "2026-2027",
+  "source": "NAU Academic Catalog",
+  "prerequisites": {
+    "CS 126": {
+      "prerequisite": [],
+      "preOrCorequisite": [["MAT 125", "MAT 125H"]],
+      "corequisite": ["CS 126L"],
+      "note": "Pre- or Corequisite: MAT 125 or MAT 125H or placement; Corequisite: CS 126L."
+    },
+    "CS 136": {
+      "prerequisite": ["CS 126"],
+      "corequisite": ["CS 136L"],
+      "minimumGrade": "C or better in CS 126"
+    },
+    "CS 200": {
+      "prerequisite": ["CS 126"],
+      "minimumGrade": "C or better in CS 126"
+    },
+    "CS 249": {
+      "prerequisite": ["CS 105", "CS 136"],
+      "preOrCorequisite": [["CS 200", "EE 215", "IMG 186"], "MAT 226"],
+      "minimumGrade": "C or better in all prerequisites",
+      "note": "Pre- or Corequisite: (CS 200, EE 215, or IMG 186) and MAT 226."
+    }
+  }
+}
