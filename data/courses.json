@@ -1,0 +1,10 @@
+{
+  "catalogYear": "2026-2027",
+  "source": "NAU Academic Catalog",
+  "courses": [
+    {"code": "CS 126", "slug": "cs-126", "title": "Computer Science I", "units": 3, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=001727&catalogYear=2627"},
+    {"code": "CS 136", "slug": "cs-136", "title": "Computer Science II", "units": 3, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=001728&catalogYear=2627"},
+    {"code": "CS 200", "slug": "cs-200", "title": "Introduction to Software Engineering", "units": 3, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=009396&catalogYear=2627"},
+    {"code": "CS 249", "slug": "cs-249", "title": "Data Structures", "units": 3, "catalogUrl": "https://catalog.nau.edu/Courses/course?courseId=001737&catalogYear=2627"}
+  ]
+}
