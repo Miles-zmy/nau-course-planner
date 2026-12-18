@@ -1,5 +1,6 @@
 {
   "tracked": ["CS 105", "CS 126", "CS 136", "CS 200", "CS 205", "CS 212", "CS 249", "CS 305", "CS 312", "CS 315", "CS 345", "CS 376", "CS 386", "CS 396", "CS 421", "CS 430", "CS 460", "CS 470", "CS 480", "CS 481", "MAT 125", "MAT 136", "MAT 137", "MAT 226", "MAT 238", "MAT 239", "MAT 316", "MAT 320", "MAT 318", "MAT 362"],
+  "alternatives": [{"code": "MAT 237", "alternativeTo": "MAT 238", "note": "MAT 239 accepts MAT 237 or MAT 238 as a pre/corequisite; students may not earn credit for both MAT 237 and MAT 238."}],
   "homepagePriorityOrder": ["CS 105", "MAT 125", "CS 126", "CS 136", "CS 200", "MAT 226", "CS 249"],
-  "priorityReason": "CS 105 and MAT 125 (or placement) feed CS 126; CS 126 unlocks CS 136 and CS 200; CS 105, CS 136, CS 200 (or EE 215/IMG 186) and MAT 226 feed CS 249, which unlocks most upper-division CS courses. MAT 320 comes before MAT 318."
+  "priorityReason": "CS 105 and MAT 125 (or placement) feed CS 126; CS 126 unlocks CS 136 and CS 200; CS 105, CS 136, MAT 226, and CS 200 (pre/corequisite) feed CS 249."
 }
