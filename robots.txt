@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miles-zmy.github.io/nau-course-planner/sitemap.xml
