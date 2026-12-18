@@ -93,6 +93,15 @@ against the source.
 - This tool has **no verified user base** and makes no claim of student
   adoption. It is a portfolio project, not an official advising product.
 
+## Tests
+
+Zero-dependency regression tests execute the production eligibility script
+from `index.html` directly:
+
+```
+node tests/eligibility.test.js
+```
+
 ## Repository layout
 
 ```
@@ -100,6 +109,7 @@ index.html          Homepage checker
 courses/            31 static course pages
 data/               courses.json, prerequisites.json, tracked_courses.json
 docs/               Decision case study
+tests/              Eligibility regression tests (zero-dependency)
 sitemap.xml         Search-engine sitemap
 robots.txt          Crawler rules
 ```
